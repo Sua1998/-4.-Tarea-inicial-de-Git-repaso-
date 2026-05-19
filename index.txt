@@ -1,4 +1,10 @@
 RECETA: Tarta de manzana
+HEAD
 Ingredientes: masa, manzanas, azúcar
 
 ⭐ Receta destacada del mes ⭐
+
+Ingredientes: masa, manzanas, azúcar, mantequilla, aceite de coco.
+
+Versión vegana adaptada
+version-vegana
